@@ -1,11 +1,6 @@
 //Understanding Fetch Function
-function randomUser (){
-    fetch (`https://randomuser.me/api/`).
-    then(function (raw){
-        return raw.json();
-    }).then(function (data){
-        console.log(data);
-    });
-}
-
-randomUser();
+async function randomUser (){
+    let apiURL = await fetch (`https://randomuser.me/api/`)
+    let rawdata =await apiURL.json();
+    console.log(rawdata.results[0]);
+}randomUser();
