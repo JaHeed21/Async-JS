@@ -1,5 +1,5 @@
-const paymentSuccess = false;
-const marks = 0;
+const paymentSuccess = true;
+const marks = 90;
 
 const enroll = function (){
     console.log("Course Enrollment is in progress...");
