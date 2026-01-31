@@ -41,8 +41,7 @@ const getCertificate = function (){
 
     const promise = new Promise((resolve)=>{
         setTimeout(()=>{
-            console.log('Consgrats!... You got CERTIFICATE');
-            resolve();
+            resolve('Consgrats!... You got CERTIFICATE');
         },1000);
     })
     return promise;
@@ -51,6 +50,9 @@ const getCertificate = function (){
 enroll()
 .then(progress)
 .then(getCertificate)
+.then((value)=>{
+    console.log(value);
+})
 .catch((err)=>{
     console.log(err);
-})
+});
